@@ -14,9 +14,9 @@
 
 ## Sobre mí
 
-Soy Full Stack Developer con formación en Henry y especial interés en el desarrollo frontend, la integración de APIs y la construcción de aplicaciones web mantenibles.
+Soy desarrollador Full Stack, graduado de Henry, con experiencia práctica en el desarrollo de aplicaciones web, creación de interfaces, integración de APIs y desarrollo de funcionalidades backend.
 
-Busco desarrollar soluciones que combinen una estructura de código clara, funcionalidad y una buena experiencia de usuario.
+Me interesa construir soluciones funcionales, organizadas y mantenibles, prestando especial atención a la calidad del código, la experiencia del usuario y las buenas prácticas de desarrollo. Busco continuar creciendo profesionalmente y aportar valor a través de la tecnología.
 
 
 ## Tech Stack
