@@ -18,16 +18,36 @@ Soy Full Stack Developer con formación en Henry y especial interés en el desar
 
 Busco desarrollar soluciones que combinen una estructura de código clara, funcionalidad y una buena experiencia de usuario.
 
-## Tecnologías
 
-- React
-- TypeScript
-- JavaScript
-- Node.js
-- Express
-- PostgreSQL
-- Firebase
-- Git
+
+## Tech Stack
+
+Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite&theme=dark" alt="Tecnologías frontend"/>
+  <br/>
+  <sub>React · TypeScript · JavaScript · HTML · CSS · Vite</sub>
+</p>
+
+### Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase&theme=dark" alt="Tecnologías backend y bases de datos"/>
+  <br/>
+  <sub>Node.js · Express · PostgreSQL · Firebase</sub>
+</p>
+
+### Tools & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,vitest&theme=dark" alt="Herramientas de desarrollo"/>
+  <br/>
+  <sub>Git · GitHub · VS Code · Vercel · Vitest</sub>
+</p>
+
 
 ## Proyectos destacados
 
