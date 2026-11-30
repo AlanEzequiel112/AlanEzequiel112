@@ -1,0 +1,51 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="265" viewBox="0 0 1000 265">
+
+  <!-- Definición de colores -->
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101b30"/>
+      <stop offset="100%" stop-color="#152e43"/>
+    </linearGradient>
+
+    <pattern id="lines" width="45" height="45" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <line x1="0" y1="0" x2="0" y2="45" stroke="#74b9e5" stroke-opacity="0.09" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1000" height="265" rx="12" fill="url(#background)"/>
+
+  <!-- Decoración lateral -->
+  <rect x="680" width="308" height="265" fill="url(#lines)"/>
+
+  <!-- Línea de acento -->
+  <rect x="45" y="48" width="48" height="4" rx="2" fill="#64b5f6"/>
+
+  <!-- Presentación profesional -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <text x="45" y="87" font-size="16" letter-spacing="4" fill="#91c8f4">
+      SOFTWARE DEVELOPER
+    </text>
+
+    <text x="45" y="138" font-size="42" font-weight="700" fill="#f0f6fc">
+      Alan Ezequiel Cardiello
+    </text>
+
+    <text x="45" y="177" font-size="23" fill="#b1c9df">
+      Full Stack Developer · Frontend oriented
+    </text>
+
+    <text x="45" y="221" font-size="17" fill="#91a9bf">
+      Clean code. Thoughtful design. Continuous learning.
+    </text>
+
+  </g>
+
+  <!-- Símbolo de programación -->
+  <text x="855" y="155" font-family="monospace" font-size="65" text-anchor="middle" fill="#77b6df" opacity="0.5">
+    &lt;/&gt;
+  </text>
+
+</svg>

@@ -1,4 +1,6 @@
-# Hola, soy Alan Ezequiel Cardiello
+<p align="center">
+  <img src="./assets/banners/banner.svg" alt="Alan Ezequiel Cardiello - Full Stack Developer" width="100%"/>
+</p>
 
 Soy Full Stack Developer con formación en Henry.
 
