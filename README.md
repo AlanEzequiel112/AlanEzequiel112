@@ -67,6 +67,15 @@ Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/AlanEzequiel112/Proyecto-m2-blog-api">
+    <img src="./assets/projects/blog-api.svg" width="49%" alt="Blog API - Node.js, Express y PostgreSQL"/>
+  </a>
+  <a href="https://github.com/AlanEzequiel112/ProyectoM1_CardielloEzequiel">
+    <img src="./assets/projects/color-palette.svg" width="49%" alt="Color Palette Generator"/>
+  </a>
+</p>
+
 ## Actualmente
 
 - Profundizando mis conocimientos en React y TypeScript.
