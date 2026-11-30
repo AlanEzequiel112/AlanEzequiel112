@@ -49,13 +49,23 @@ Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
 </p>
 
 
+
 ## Proyectos destacados
 
-- 💳 Ovni Wallet
-- 🤖 MCP GitHub Server
-- 🕷 Spider Chat
-- ✅ Task Manager
+<p align="center">
+  <a href="https://github.com/OvniWallet/ovni-wallet-frontend">
+    <img src="./assets/projects/ovni-wallet.svg" width="49%" alt="Ovni Wallet - React, TypeScript y Vite"/>
+  </a>
+  <a href="https://github.com/AlanEzequiel112/Proyecto-m5-mcp-github">
+    <img src="./assets/projects/mcp-github.svg" width="49%" alt="MCP GitHub Server - TypeScript, Node.js y MCP"/>
+  </a>
+</p>
 
-## Contacto
-
-- [LinkedIn](https://www.linkedin.com/in/ezequiel-cardiello)
+<p align="center">
+  <a href="https://github.com/AlanEzequiel112/proyecto-m3-spiderChat-api">
+    <img src="./assets/projects/spider-chat.svg" width="49%" alt="Spider Chat - JavaScript, Gemini y Vercel"/>
+  </a>
+  <a href="https://github.com/AlanEzequiel112/proyecto-m4-task-manager">
+    <img src="./assets/projects/task-manager.svg" width="49%" alt="Task Manager - React, TypeScript y Firebase"/>
+  </a>
+</p>

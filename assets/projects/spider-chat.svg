@@ -1,0 +1,62 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220">
+
+  <title>Spider Chat</title>
+  <desc>Aplicación web de chat con integración de inteligencia artificial mediante Gemini.</desc>
+
+  <!-- Colores -->
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101b30"/>
+      <stop offset="100%" stop-color="#152e43"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo y borde -->
+  <rect x="1" y="1" width="478" height="218" rx="12"
+        fill="url(#background)" stroke="#30445d" stroke-width="1.5"/>
+
+  <!-- Icono del proyecto -->
+  <g transform="translate(24,22)" fill="none"
+     stroke="#8ec5f4" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 2H22A4 4 0 0 1 26 6V18A4 4 0 0 1 22 22H9L2 27V6A4 4 0 0 1 4 2Z"/>
+    <path d="M8 9H20M8 15H17"/>
+  </g>
+
+  <!-- Título -->
+  <text x="62" y="42" font-family="Segoe UI, Arial, sans-serif"
+        font-size="21" font-weight="600" fill="#f0f6fc">
+    Spider Chat
+  </text>
+
+  <!-- Separador -->
+  <line x1="24" y1="61" x2="456" y2="61"
+        stroke="#30445d"/>
+
+  <!-- Descripción -->
+  <g font-family="Segoe UI, Arial, sans-serif"
+     font-size="16" fill="#b1c9df">
+    <text x="24" y="90">Aplicación web de chat con</text>
+    <text x="24" y="113">integración de la API de Gemini.</text>
+  </g>
+
+  <!-- Tecnologías -->
+  <circle cx="29" cy="150" r="4" fill="#f7df1e"/>
+
+  <text x="42" y="155" font-family="Segoe UI, Arial, sans-serif"
+        font-size="14" fill="#91a9bf">
+    JavaScript · Gemini · Vercel
+  </text>
+
+  <!-- Enlace visual -->
+  <text x="24" y="194" font-family="Segoe UI, Arial, sans-serif"
+        font-size="15" font-weight="600" fill="#58a6ff">
+    Ver repositorio
+  </text>
+
+  <path d="M438 194L452 180M440 180H452V192"
+        fill="none" stroke="#58a6ff" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
