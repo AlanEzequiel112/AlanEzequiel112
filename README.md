@@ -19,7 +19,6 @@ Soy Full Stack Developer con formación en Henry y especial interés en el desar
 Busco desarrollar soluciones que combinen una estructura de código clara, funcionalidad y una buena experiencia de usuario.
 
 
-
 ## Tech Stack
 
 Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
@@ -48,8 +47,6 @@ Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
   <sub>Git · GitHub · VS Code · Vercel · Vitest</sub>
 </p>
 
-
-
 ## Proyectos destacados
 
 <p align="center">
@@ -69,3 +66,10 @@ Tecnologías y herramientas que utilizo en mis proyectos de desarrollo.
     <img src="./assets/projects/task-manager.svg" width="49%" alt="Task Manager - React, TypeScript y Firebase"/>
   </a>
 </p>
+
+## Actualmente
+
+- Profundizando mis conocimientos en React y TypeScript.
+- Mejorando mis prácticas de arquitectura y organización del código.
+- Explorando la integración de inteligencia artificial en el desarrollo de software.
+- Desarrollando mis habilidades de inglés técnico.
